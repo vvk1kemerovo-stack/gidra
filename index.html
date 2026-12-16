@@ -146,7 +146,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 /* =====================================================================
    112: ДИСПЕТЧЕР ГОРОДА — Telegram Mini App (один файл, без внешних ресурсов)
    ===================================================================== */
-const INVOICE_API = '';   // URL вашего сервера, который создаёт ссылку на счёт Stars (см. README, раздел openInvoice); пусто — покупка идёт через чат с ботом
+const INVOICE_API = 'https://gidra-bot.onrender.com';   // URL вашего сервера, который создаёт ссылку на счёт Stars (см. README, раздел openInvoice); пусто — покупка идёт через чат с ботом
 const BOT_USERNAME = 'gidra_city_bot';   // <-- username бота БЕЗ @ (нужен для покупок Stars)
 
 /* ---------- Telegram ---------- */
@@ -1800,7 +1800,7 @@ function buySkinCredits(id) {
 /* =====================================================================
    v1.6: часы, синхронизация (ТОП, объявления, бусты, ивенты), админ, районы/базы/центр
    ===================================================================== */
-const SYNC_API = '';   // URL сервера бота, например https://my-bot.example.com/api  (пусто = локальный режим для теста на этом устройстве)
+const SYNC_API = 'https://gidra-bot.onrender.com';
 const LS_SRV = 'd112_local_srv';
 const isAdm = a => !!(a && ADMIN_HASH[String(a.login || '').toLowerCase()] && pwHash(String(a.login).toLowerCase(), String(a.pw || '')) === ADMIN_HASH[String(a.login).toLowerCase()]);
 const admAuth = () => { let pw = ''; try { pw = sessionStorage.getItem('d112_admpw') || ''; } catch (e) {} return { login: SESSION, pw }; };
